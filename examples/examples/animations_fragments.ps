@@ -1,0 +1,27 @@
+// Copia bg-mountains.jpg y diagram.png a la carpeta assets/ antes de compilar.
+presentation "Animaciones y Fragmentos" {
+  theme: "night";
+  background: "#10151a";
+
+  slide "Intro" {
+    layout: stack;
+    title "Revelando contenido paso a paso" @(align: "center", color: "#ffffff");
+    text "Primero…" @(fragment: true, fragment_index: 0);
+    text "…luego esto" @(fragment: true, fragment_index: 1);
+    text "…y finalmente esto" @(fragment: true, fragment_index: 2);
+    bullet {
+      "Elemento 1";
+      "Elemento 2";
+      "Elemento 3";
+    } @(fragment: true, fragment_index: 3);
+    notes "Demostrar cómo aparecen los fragments con índice.";
+  }
+
+  slide "Con fondo" {
+    layout: frame;
+    background: image("bg-mountains.jpg") @(fit: "fit", opacity: 0.35);
+    title "Fondo con opacidad" @(color: "#ffffff", class: "r-frame");
+    text "Este texto aparece como fragmento" @(fragment: true, fragment_index: 0);
+    image "diagram.png" @(class: "r-stretch", fragment: true, fragment_index: 1);
+  }
+}

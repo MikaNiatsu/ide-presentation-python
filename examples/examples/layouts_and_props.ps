@@ -1,0 +1,43 @@
+presentation "Layouts y Propiedades" {
+  theme: "moon";
+
+  slide "Title Slide" {
+    layout: fit_text;
+    title "Título Principal";
+    subtitle "Subtítulo" @(style: "underline");
+  }
+
+  slide "Title Content" {
+    layout: fit_text;
+    title "Encabezado";
+    text "Contenido debajo del título" @(class: "r-frame");
+  }
+
+  slide "Content Only" {
+    text "Sólo contenido" @(style: "bold");
+  }
+
+  slide "Blank" {
+    text "Slide en blanco con texto";
+  }
+
+  slide "Stack" {
+    layout: stack;
+    text "Caso A" @(class: "fragment", fragment_index: 1);
+    text "Caso B" @(class: "fragment", fragment_index: 2);
+  }
+
+  slide "Picture Caption" {
+    layout: frame;
+    text "Pie de foto" @(align: "center", color: "#222222");
+  }
+
+  slide "Propiedades varias" {
+    background: "#d3d3d3" @(opacity: 0.5);
+    text "HEX color" @(color: "#00ff00");
+    text "RGB color" @(color: "rgb(255, 0, 0)");
+    text "Fit helper" @(class: "r-stretch");
+    text "Clase helper" @(class: "r-fit-text");
+    text "Fuente" @(font: "Inter");
+  }
+}

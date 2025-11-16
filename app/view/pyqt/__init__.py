@@ -1,0 +1,1 @@
+"""Submódulo PyQt de la capa de vista."""

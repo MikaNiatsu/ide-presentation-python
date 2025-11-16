@@ -1,0 +1,21 @@
+# Entorno y dependencias
+venv/
+__pycache__/
+*.pyc
+
+# Artefactos de build y distribución
+build/
+dist/
+*.log
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PyInstaller
+*.spec
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/

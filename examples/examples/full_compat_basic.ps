@@ -1,0 +1,31 @@
+presentation "Demo Full Basic" {
+  theme: "black";
+  background: "#202020" @(opacity: 0.9);
+
+  slide "Intro" {
+    transition: "fade";
+    background_transition: "slide";
+    autoslide: 5000;
+    layout: fit_text;
+    background: "#333333" @(opacity: 0.7);
+    title "Bienvenido" @(align: "center");
+    subtitle "Resumen";
+    text "Este deck prueba transiciones y notas." @(style: "bold", class: "r-fit-text");
+    notes "Hablar sobre objetivos y agenda";
+  }
+
+  slide {
+    bullet {
+      "Item 1";
+      "Item 2";
+      "Item 3";
+    } @(fragment: true, fragment_index: 1);
+    text "Detalle 1" @(class: "fragment", fragment_index: 2);
+    text "Texto centrado" @(align: "center", color: "#000080");
+  }
+
+  slide "Fondo color" {
+    background: "#ffa500";
+    text "Fondo con color sólido" @(style: "italic");
+  }
+}

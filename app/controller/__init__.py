@@ -1,0 +1,1 @@
+"""Capa de control (controller): orquestación y entrypoints."""

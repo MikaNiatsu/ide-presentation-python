@@ -1,0 +1,17 @@
+// Copia cat.png y cat.webp a la carpeta assets/ antes de compilar este ejemplo.
+// Puedes usar los archivos en examples/ como origen.
+presentation "Fondos e Imágenes" {
+  theme: "beige";
+  background: "#ffffff";
+
+  slide "Imagen de fondo" {
+    background: image("cat.png") @(fit: "fit", opacity: 0.8);
+    text "Background con imagen";
+  }
+
+  slide "Imagen elemento" {
+    layout: frame;
+    image "cat.webp" @(class: "r-frame");
+    text "Foto con pie";
+  }
+}

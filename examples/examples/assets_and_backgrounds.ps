@@ -1,0 +1,21 @@
+// Copia bg.jpg, logo.png y chart.svg a assets/ antes de compilar.
+presentation "Fondos e Imágenes Avanzado" {
+  theme: "serif";
+  background: "#f7f7f7";
+
+  slide "Fondo por slide" {
+    text "Usa background por slide para anular el global";
+    background: image("bg.jpg") @(fit: "fill", opacity: 0.5);
+  }
+
+  slide "Imagen elemento y estilos" {
+    layout: frame;
+    image "logo.png" @(class: "r-frame");
+    text "Logo enmarcado" @(align: "center");
+  }
+
+  slide "SVG + stretch" {
+    image "chart.svg" @(class: "r-stretch");
+    text "Gráfico estirado" @(style: "italic");
+  }
+}

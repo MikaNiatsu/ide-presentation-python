@@ -1,0 +1,33 @@
+presentation "Layouts Avanzados" {
+  theme: "league";
+
+  slide "Stack vertical" {
+    layout: stack;
+    title "Stack" @(align: "center");
+    text "Elemento A";
+    text "Elemento B";
+  }
+
+  slide "Fit Text demo" {
+    layout: fit_text;
+    title "Texto ajustado" @(class: "r-fit-text");
+    text "Este bloque se adapta al espacio";
+  }
+
+  slide "Stretch demo" {
+    layout: fit_text;
+    text "Contenido estirado" @(class: "r-stretch");
+  }
+
+  slide "Frame demo" {
+    layout: frame;
+    title "Marco alrededor" @(style: "underline");
+    text "Contenido con marco" @(class: "r-frame");
+  }
+
+  slide "Alineación y color" {
+    text "Centro" @(align: "center", color: "#222222");
+    text "Derecha" @(align: "right");
+    text "Izquierda" @(align: "left");
+  }
+}

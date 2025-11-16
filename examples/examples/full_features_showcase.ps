@@ -1,0 +1,35 @@
+// Copia bg-grid.png y photo.jpg a assets/ antes de compilar.
+presentation "Cobertura Completa" {
+  theme: "black";
+  background: "#202020" @(opacity: 0.9);
+
+  slide "Transiciones y autoavance" {
+    transition: "fade";
+    background_transition: "slide";
+    autoslide: 4000;
+    layout: fit_text;
+    background: "#333333" @(opacity: 0.7);
+    title "Bienvenido" @(align: "center");
+    subtitle "Resumen";
+    text "Prueba de style y clase helper" @(style: "bold", class: "r-fit-text");
+    notes "Recordatorio de la agenda";
+    comment "Este comentario no aparece en la salida";
+  }
+
+  slide "Bullets + fragments" {
+    bullet {
+      "Item 1";
+      "Item 2";
+      "Item 3";
+      "Item 4";
+    } @(fragment: true, fragment_index: 0);
+    text "Más detalle" @(class: "fragment", fragment_index: 1);
+    text "Color y alineación" @(align: "center", color: "#000080");
+  }
+
+  slide "Fondos y opacidad" {
+    background: image("bg-grid.png") @(fit: "fit", opacity: 0.6);
+    text "Fondo con imagen y opacidad";
+    image "photo.jpg" @(class: "r-frame");
+  }
+}
